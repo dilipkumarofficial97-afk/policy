@@ -64,9 +64,7 @@ If you are accessing our App from outside [Your Country], please note that your 
 11. Contact Us
 If you have any questions about this Privacy Policy or our data practices, please contact us:
 
-Email: [your-email@example.com]
-Address: [Your Company Address]
-Phone: [Your Phone Number] (optional)
+Email: test@test.com
 12. Legal Compliance
 This Privacy Policy is designed to comply with applicable privacy laws including:
 
